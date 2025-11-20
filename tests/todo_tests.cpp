@@ -18,12 +18,12 @@ void testRemoveTask() {
 
 void testListTasks() {
     TodoList todoList;
-    todoList.addTask("Test task 1");
     todoList.addTask("Test task 2");
+    todoList.addTask("Test task 1");
     std::vector<std::string> tasks = todoList.getTasks();
     assert(tasks.size() == 2);
-    assert(tasks[0] == "Test task 1");
-    assert(tasks[1] == "Test task 2");
+    assert(tasks[0] == "Test task 2");
+    assert(tasks[1] == "Test task 1");
 }
 
 int main() {
