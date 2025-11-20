@@ -2,15 +2,8 @@
 
 This is a simple command-line to-do application written in C++. It allows users to manage their tasks efficiently through a straightforward interface.
 
-## Features
-
-- Add tasks to your to-do list
-- Remove tasks from your to-do list
-- List all tasks
-- Load and save tasks to a file
 
 ## Quick Start
-
 1. Clone the repository:
    ```
    git clone https://github.com/yourusername/cpp-todo-cli.git
@@ -39,3 +32,4 @@ We welcome contributions! Please see the [CONTRIBUTING.md](CONTRIBUTING.md) file
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+#Contributor : Tanish Parekh
